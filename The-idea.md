@@ -1,1 +1,0 @@
-This document will try to summarize the general idea of the project
